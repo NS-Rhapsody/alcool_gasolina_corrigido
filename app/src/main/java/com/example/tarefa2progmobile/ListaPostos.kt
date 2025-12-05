@@ -14,6 +14,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -96,7 +97,7 @@ fun PostoCard(posto: Posto, onDelete: () -> Unit, onEdit: () -> Unit) {
             Text(text = "Latitude: ${posto.latitude}")
             Text(text = "Longitude: ${posto.longitude}")
             Spacer(modifier = Modifier.height(8.dp))
-            Text(text = "${context.getString(R.string.registrado_em)}: ${posto.dataRegistro}", fontSize = 12.sp, color = MaterialTheme.colorScheme.outline)
+            Text(text = "${context.getString(R.string.registrado_em)}: ${posto.dataRegistro}", fontSize = 12.sp, color = Color(0xFF555861))
 
             Row(
                 modifier = Modifier.fillMaxWidth(),

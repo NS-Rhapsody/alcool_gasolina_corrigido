@@ -22,6 +22,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController // <- MUDANÇA 1: Importação nova
@@ -85,7 +86,7 @@ fun AdicionarPosto(navController: NavController) { // <- MUDANÇA 2: Recebe NavC
         OutlinedTextField(
             value = precoAlcool,
             onValueChange = { precoAlcool = it },
-            label = { Text(context.getString(R.string.preco_alcool)) },
+            label = { Text(context.getString(R.string.preco_alcool), color = Color(0xFF555861)) },
             modifier = Modifier.fillMaxWidth()
         )
 
@@ -94,7 +95,7 @@ fun AdicionarPosto(navController: NavController) { // <- MUDANÇA 2: Recebe NavC
         OutlinedTextField(
             value = precoGasolina,
             onValueChange = { precoGasolina = it },
-            label = { Text(context.getString(R.string.preco_gasolina)) },
+            label = { Text(context.getString(R.string.preco_gasolina), color = Color(0xFF555861)) },
             modifier = Modifier.fillMaxWidth()
         )
 
@@ -103,7 +104,7 @@ fun AdicionarPosto(navController: NavController) { // <- MUDANÇA 2: Recebe NavC
         OutlinedTextField(
             value = posto,
             onValueChange = { posto = it },
-            label = { Text(context.getString(R.string.nome_posto)) },
+            label = { Text(context.getString(R.string.nome_posto), color = Color(0xFF555861)) },
             modifier = Modifier.fillMaxWidth()
         )
 
